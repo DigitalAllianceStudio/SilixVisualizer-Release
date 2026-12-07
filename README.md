@@ -35,6 +35,14 @@
 
 ## 📖 简介
 
+<div align="center">
+
+![软件截图](doc/overview-light.png)
+
+<b>变量采样、示波、节点图、实时录制演示</b>
+
+</div>
+
 SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，工具在**不打断程序运行**的前提下持续读取 RAM 中的全局变量，把数值变化实时画成波形、列表与仪表盘。适合观察控制环输出、传感器序列、状态机进度、通信负载这类「跑起来才看得见」的量。
 
 - **两条调试链路**：SEGGER J-Link / J-Trace 走原生接口，或通过 probe-rs 接入 ST-Link、DAPLink 等常见探针。

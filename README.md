@@ -9,7 +9,7 @@
 <p><i>High-Speed-Sampling (HSS) · Real-Time-Transfer (RTT) · 波形 / 观测列表 / 节点图 / 录制回放</i></p>
 
 <p>
-  <img alt="version" src="https://img.shields.io/badge/version-1.0.0-2ea44f?style=flat-square">
+  <img alt="version" src="https://img.shields.io/badge/version-1.1.0-2ea44f?style=flat-square">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D6?style=flat-square&logo=windows&logoColor=white">
   <img alt="tier" src="https://img.shields.io/badge/license-Std%20%2F%20Pro-8B5CF6?style=flat-square">
 </p>
@@ -29,7 +29,7 @@
 </div>
 
 > [!NOTE]
-> 当前版本 **v1.0.0**。下载请前往 [GitHub Releases](https://github.com/DigitalAllianceStudio/SilixVisualizer-Release/releases/latest) 或 [Gitee Releases](https://gitee.com/tomystark/SilixVisualizer-Release/releases/latest)，两个镜像内容一致。
+> 当前版本 **v1.1.0**。下载请前往 [GitHub Releases](https://github.com/DigitalAllianceStudio/SilixVisualizer-Release/releases/latest) 或 [Gitee Releases](https://gitee.com/tomystark/SilixVisualizer-Release/releases/latest)，两个镜像内容一致。
 
 ---
 
@@ -58,13 +58,13 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 | **RTT 采样** | 目标端 `SEGGER_RTT` 上行通道里由固件写出的 J-Scope 数据帧 | 固件主动推送、需要高帧率或自定义数据类型时 |
 | **节点图模式** | 只连接目标、不启动采样会话，按设定的刷新率读取变量 | 把调试目标当「控制面板」，只关心仪表、数值与开关量 |
 
-> HSS 只支持不超过 4 字节的标量；带 Cache 的 MCU 需要把被监视变量放在非缓存段。RTT 通道名以 `JScope_` / `J-Scope_` 开头，帧格式由固件中的 `FORMAT` 声明。
+> HSS 只支持不超过 4 字节的标量；带 Cache 的 MCU 需要把被监视变量放在非缓存段。RTT 通道名以 `JScope_` 开头（连字符写法 `J-Scope_` 不是 SEGGER 官方约定，自 1.1.0 起不再接受），帧格式由固件中的 `FORMAT` 声明。
 
 ## 🧭 核心视图
 
 | 波形视图 | 观测列表 | 节点图 |
 | :---: | :---: | :---: |
-| 所有通道共享一条 Y 轴，支持时间轴缩放、波形全览拖拽、X / Y 游标测量与自适应量程；数据量大时自动降采样，缩放依旧流畅。 | 分组管理变量，支持别名、公式、采样 / 示波开关、最小值 / 最大值 / 滑动平均统计，以及连接目标后的在线改值。 | 用有向无环图把「数据来源 → 处理 → 显示」连起来：通道源、数学、表达式、FIR / IIR 滤波、FFT 频谱，以及仪表、LED、数值、进度条、计量条、姿态等显示节点。 |
+| 所有通道共享一条 Y 轴，支持时间轴缩放、波形全览拖拽、X / Y 游标测量与自适应量程；数据量大时自动降采样，缩放依旧流畅。 | 分组管理变量，支持别名、公式、采样 / 示波开关、最小值 / 最大值 / 滑动平均统计，以及连接目标后的在线改值。 | 用有向无环图把「数据来源 → 处理 → 显示」连起来：通道源、数学、表达式、FIR / IIR 滤波、FFT / IFFT 频谱，以及仪表、LED、数值、进度条、计量条、姿态等显示节点。 |
 
 **录制与回放**：按 `F9` 开启实时录制后，采样数据持续写入独立会话文件，可随时导出为 CSV；回放模式载入历史 CSV，支持播放 / 暂停 / 停止、倍速与拖动定位。波形导出的 CSV 与录制导出一致，首列为 `time_us`，可直接用于回放。
 
@@ -112,7 +112,12 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 | 观测分组管理 | — | ✅ |
 | 节点图模式下的连接目标 | — | ✅ |
 | 录制会话管理中的「导出 CSV」 | — | ✅ |
-| 节点图输入类节点（开关 / 按钮 / 滑块） | — | ✅ |
+| 节点图输入类节点（开关 / 按钮 / 滑块 / 旋钮） | — | ✅ |
+| 节点图页数（HSS / RTT / 节点图 / 回放各自） | 1 页 | 不限 |
+| 单页节点数 | 10 个 | 不限 |
+| 节点图撤销 / 重做、复制 / 粘贴 | ✅ | ✅ |
+| 性能监视器与诊断包导出 | ✅ | ✅ |
+| 波形 / 节点图刷新率设置 | ✅ | ✅ |
 | 在线改值的滑块、位栅格与连续写入 | — | ✅ |
 
 </details>

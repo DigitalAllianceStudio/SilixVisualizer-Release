@@ -37,7 +37,7 @@
 
 <div align="center">
 
-![软件截图](doc/overview-light.png)
+![软件截图](doc/overview-light-zh.png)
 
 <b>变量采样、示波、节点图、实时录制演示</b>
 
@@ -135,6 +135,14 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 
 > 手头暂时没有调试器？在「调试器设置」中把后端切换为 **Fake 虚拟后端**，即可先熟悉界面、节点图与录制流程。
 
+<div align="center">
+
+![调试器设置](doc/debugger-settings-light-zh.png)
+
+<b>调试器设置：后端切换、探针与目标芯片</b>
+
+</div>
+
 ## 🖼️ 软件截图
 
 <div align="center">
@@ -182,7 +190,7 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 </td>
 <td width="50%" align="center">
 
-![深色主题](doc/overview-dark.png)
+![深色主题](doc/overview-dark-zh.png)
 
 <b>深色主题</b>
 

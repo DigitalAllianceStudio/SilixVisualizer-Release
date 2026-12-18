@@ -9,7 +9,7 @@
 <p><i>High-Speed-Sampling (HSS) · Real-Time-Transfer (RTT) · 波形 / 观测列表 / 节点图 / 录制回放</i></p>
 
 <p>
-  <img alt="version" src="https://img.shields.io/badge/version-1.1.0-2ea44f?style=flat-square">
+  <img alt="version" src="https://img.shields.io/badge/version-1.2.0-2ea44f?style=flat-square">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D6?style=flat-square&logo=windows&logoColor=white">
   <img alt="tier" src="https://img.shields.io/badge/license-Std%20%2F%20Pro-8B5CF6?style=flat-square">
 </p>
@@ -29,7 +29,7 @@
 </div>
 
 > [!NOTE]
-> 当前版本 **v1.1.0**。下载请前往 [GitHub Releases](https://github.com/DigitalAllianceStudio/SilixVisualizer-Release/releases/latest) 或 [Gitee Releases](https://gitee.com/tomystark/SilixVisualizer-Release/releases/latest)，两个镜像内容一致。
+> 当前版本 **v1.2.0**。下载请前往 [GitHub Releases](https://github.com/DigitalAllianceStudio/SilixVisualizer-Release/releases/latest) 或 [Gitee Releases](https://gitee.com/tomystark/SilixVisualizer-Release/releases/latest)，两个镜像内容一致。
 
 ---
 
@@ -48,6 +48,7 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 - **两条调试链路**：SEGGER J-Link / J-Trace 走原生接口，或通过 probe-rs 接入 ST-Link、DAPLink 等常见探针。
 - **两种采样模式**：HSS 高速采样与 RTT 实时传输，同一套观测列表、波形与节点图。
 - **离线可复现**：录制数据落盘保存，随时载入回放；也支持把波形导出为 CSV 交给 Python / Excel 分析。
+- **AI 助手与外部 Agent**：内置 AI 助手可在应用内对话操作工程，也可通过附带的 `silix-agent.exe` 以 MCP / CLI 接入外部 Agent。
 - **单一安装包**：免费 `Std` 与付费 `Pro` 在同一程序中，通过离线激活切换。
 
 ## 🔀 三条数据链路
@@ -119,6 +120,8 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 | 性能监视器与诊断包导出 | ✅ | ✅ |
 | 波形 / 节点图刷新率设置 | ✅ | ✅ |
 | 在线改值的滑块、位栅格与连续写入 | — | ✅ |
+| AI 助手（应用内对话、思考模式、快捷指令、导出对话） | — | ✅ |
+| 外部 Agent 接口（MCP / CLI，33 个工具） | — | ✅ |
 
 </details>
 

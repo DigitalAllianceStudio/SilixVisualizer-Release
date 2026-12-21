@@ -9,7 +9,7 @@
 <p><i>High-Speed-Sampling (HSS) · Real-Time-Transfer (RTT) · 波形 / 观测列表 / 节点图 / 录制回放</i></p>
 
 <p>
-  <img alt="version" src="https://img.shields.io/badge/version-1.2.0-2ea44f?style=flat-square">
+  <img alt="version" src="https://img.shields.io/badge/version-1.2.1-2ea44f?style=flat-square">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D6?style=flat-square&logo=windows&logoColor=white">
   <img alt="tier" src="https://img.shields.io/badge/license-Std%20%2F%20Pro-8B5CF6?style=flat-square">
 </p>
@@ -29,7 +29,7 @@
 </div>
 
 > [!NOTE]
-> 当前版本 **v1.2.0**。下载请前往 [GitHub Releases](https://github.com/DigitalAllianceStudio/SilixVisualizer-Release/releases/latest) 或 [Gitee Releases](https://gitee.com/tomystark/SilixVisualizer-Release/releases/latest)，两个镜像内容一致。
+> 当前版本 **v1.2.1**。下载请前往 [GitHub Releases](https://github.com/DigitalAllianceStudio/SilixVisualizer-Release/releases/latest) 或 [Gitee Releases](https://gitee.com/tomystark/SilixVisualizer-Release/releases/latest)，两个镜像内容一致。
 
 ---
 

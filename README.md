@@ -9,7 +9,7 @@
 <p><i>High-Speed-Sampling (HSS) · Real-Time-Transfer (RTT) · 波形 / 观测列表 / 节点图 / 录制回放</i></p>
 
 <p>
-  <img alt="version" src="https://img.shields.io/badge/version-1.2.1-2ea44f?style=flat-square">
+  <img alt="version" src="https://img.shields.io/badge/version-1.3.0-2ea44f?style=flat-square">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D6?style=flat-square&logo=windows&logoColor=white">
   <img alt="tier" src="https://img.shields.io/badge/license-Std%20%2F%20Pro-8B5CF6?style=flat-square">
 </p>
@@ -29,7 +29,7 @@
 </div>
 
 > [!NOTE]
-> 当前版本 **v1.2.1**。下载请前往 [GitHub Releases](https://github.com/DigitalAllianceStudio/SilixVisualizer-Release/releases/latest) 或 [Gitee Releases](https://gitee.com/tomystark/SilixVisualizer-Release/releases/latest)，两个镜像内容一致。
+> 当前版本 **v1.3.0**。下载请前往 [GitHub Releases](https://github.com/DigitalAllianceStudio/SilixVisualizer-Release/releases/latest) 或 [Gitee Releases](https://gitee.com/tomystark/SilixVisualizer-Release/releases/latest)，两个镜像内容一致。
 
 ---
 
@@ -65,9 +65,9 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 
 | 波形视图 | 观测列表 | 节点图 |
 | :---: | :---: | :---: |
-| 所有通道共享一条 Y 轴，支持时间轴缩放、波形全览拖拽、X / Y 游标测量与自适应量程；数据量大时自动降采样，缩放依旧流畅。 | 分组管理变量，支持别名、公式、采样 / 示波开关、最小值 / 最大值 / 滑动平均统计，以及连接目标后的在线改值。 | 用有向无环图把「数据来源 → 处理 → 显示」连起来：通道源、数学、表达式、FIR / IIR 滤波、FFT / IFFT 频谱，以及仪表、LED、数值、进度条、计量条、姿态等显示节点。 |
+| 支持共享 Y 轴与 Y 轴归一化（每通道独立缩放 / 偏移，可选自动归一化），时间轴缩放、波形全览拖拽、X / Y 游标测量与自适应量程；数据量大时自动降采样，缩放依旧流畅。 | 分组管理变量，支持别名、公式、采样 / 示波开关、最小值 / 最大值 / 滑动平均统计，以及连接目标后的在线改值。 | 用有向无环图把「数据来源 → 处理 → 显示」连起来：通道源、数学、表达式、FIR / IIR 滤波、FFT / IFFT 频谱，仪表、LED、数值、进度条、计量条、姿态、位格输出等显示节点，以及开关 / 按钮 / 滑块（含卷尺样式）/ 旋钮 / 位格输入等输入节点；支持运行态输入读回与画布分区 Chip 导航。 |
 
-**录制与回放**：按 `F9` 开启实时录制后，采样数据持续写入独立会话文件，可随时导出为 CSV；回放模式载入历史 CSV，支持播放 / 暂停 / 停止、倍速与拖动定位。波形导出的 CSV 与录制导出一致，首列为 `time_us`，可直接用于回放。
+**录制与回放**：按 `F9` 开启实时录制后，采样数据持续写入独立会话文件，可随时导出为 CSV；回放模式载入历史 CSV，支持播放 / 暂停 / 停止、倍速与拖动定位，列表支持拖动框选与边缘自动滚动。波形导出的 CSV 与录制导出一致，首列为 `time_us`，可直接用于回放。
 
 **姿态节点**：节点图的「姿态」显示节点用 `x / y / z` 三路位置驱动三维姿态模型与位置轨迹。姿态输入支持欧拉角（`roll / pitch / yaw`，可选度或弧度）或四元数（`q0..q3`，`q0` 为实部）；显示模式可选只看姿态、只看轨迹或两者叠加，轨迹按设定长度滚动保留最近的位置点。
 
@@ -113,7 +113,7 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 | 观测分组管理 | — | ✅ |
 | 节点图模式下的连接目标 | — | ✅ |
 | 录制会话管理中的「导出 CSV」 | — | ✅ |
-| 节点图输入类节点（开关 / 按钮 / 滑块 / 旋钮） | — | ✅ |
+| 节点图输入类型节点 | — | ✅ |
 | 节点图页数（HSS / RTT / 节点图 / 回放各自） | 1 页 | 不限 |
 | 单页节点数 | 10 个 | 不限 |
 | 节点图撤销 / 重做、复制 / 粘贴 | ✅ | ✅ |
@@ -121,7 +121,7 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 | 波形 / 节点图刷新率设置 | ✅ | ✅ |
 | 在线改值的滑块、位栅格与连续写入 | — | ✅ |
 | AI 助手（应用内对话、思考模式、快捷指令、导出对话） | — | ✅ |
-| 外部 Agent 接口（MCP / CLI，33 个工具） | — | ✅ |
+| 外部 Agent 接口（MCP / CLI，74 个工具） | — | ✅ |
 
 </details>
 

@@ -199,6 +199,54 @@ SilixVisualizer 面向嵌入式固件开发：调试器连接目标 MCU 后，�
 
 </td>
 </tr>
+<tr>
+<td width="50%" align="center">
+
+![AI 助手](doc/overview-light-zh-2.png)
+
+<b>AI 助手：应用内对话分析与操作工程</b>
+
+</td>
+<td width="50%" align="center">
+
+![AI 助手（深色）](doc/overview-dark-zh-2.png)
+
+<b>AI 助手（深色）</b>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+![性能监视器](doc/performance-monitor-light-zh.png)
+
+<b>性能监视器：采集状态、应用进程与采样 IPC 管道</b>
+
+</td>
+<td width="50%" align="center">
+
+![性能监视器（深色）](doc/performance-monitor-dark-zh.png)
+
+<b>性能监视器（深色）</b>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+![关于对话框](doc/about-light-zh.png)
+
+<b>关于对话框</b>
+
+</td>
+<td width="50%" align="center">
+
+![关于对话框（深色）](doc/about-dark-zh.png)
+
+<b>关于对话框（深色）</b>
+
+</td>
+</tr>
 </table>
 
 </div>
